@@ -1,1 +1,1 @@
-Welcome to the Robot2020 wiki!
+<meta http-equiv="refresh" content="0; url=https://github.com/Valrobotik/Robot2020/Arduino_Code/doc/html/index.html">
